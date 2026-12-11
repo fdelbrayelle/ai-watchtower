@@ -401,6 +401,7 @@ The discipline covers four quadrants across two axes — **preventive vs. defens
 - [Are Harnesses Worth the Cost?](https://martinfowler.com/articles/are-harnesses-worth-the-cost.html) — Martin Fowler — Weighing the cost of building and running an agent harness against the reliability and quality gains it delivers 📌 Unread
 - [How to Build a Software Factory with Claude Code](https://www.freecodecamp.org/news/how-to-build-software-factory-with-claude-code/) — freeCodeCamp — Structured "software factory" in Claude Code: project memory, skills, hooks, seven specialized subagents, and an orchestrator with human approval points 📌 Unread
 
+- [Introducing the Open Factory Spec](https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories) — Warp — MIT-licensed declarative spec to define a software factory as code (`factory.yaml`): agents, workflows, automations, governance, and evaluation 📌 Unread
 #### Product as a Service
 
 Managed agent offerings where the execution infrastructure, scheduling, and lifecycle management are handled by the vendor.
@@ -410,6 +411,7 @@ Managed agent offerings where the execution infrastructure, scheduling, and life
 - [Multica](https://multica.ai/) — Managed multi-agent platform for running and orchestrating AI agents at scale 📌 Unread
 - [Dots](https://openai.com/fr-FR/index/introducing-dots/) — OpenAI's always-on agents (DevDay 2026): give a dot a goal and connected apps, and it keeps working in the background in its own cloud environment, bringing results back for review 📌 Unread
 
+- [Stitch Loop](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/) — Google Labs' long-running product agent: connects to your GitHub repo and live product data (logs, user feedback), works toward measurable goals around the clock, and opens PRs from an isolated cloud sandbox for your approval, with built-in security, latency, and accessibility loops (waitlist) 📌 Unread
 #### Orchestration
 
 Frameworks for composing, routing, and coordinating multiple agents or tool calls.
