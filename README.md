@@ -630,6 +630,7 @@ AI-powered design-to-code tools and collaborative design platforms.
 - [Google Stitch](https://stitch.withgoogle.com/) — Google's AI-powered design-to-code tool 📌 Unread
 - [OpenUI](https://www.openui.com/) — Generate UI components from natural language descriptions 📌 Unread
 - [Paper](https://paper.design/) — Collaborative design tool for building interfaces 📌 Unread
+- [Generative UI](https://www.bighuman.com/blog/generative-ui) — Big Human on AI-native interfaces: runtime-assembled UI components, open protocols, conversational UX and the role of design systems 📌 Unread
 - [getdesign.md](https://getdesign.md/) — Aggregates design system docs and patterns from top brands (Stripe, Figma, Apple…) for rapid AI-assisted UI development 📌 Unread
 - [tldraw offline](https://offline.tldraw.com/) — Offline-first whiteboard app with AI integration 📌 Unread
 
@@ -957,6 +958,7 @@ AI writes fast, but someone has to maintain it.
 The last line of defense is now the main job.
 
 - [Google's Code Review Practices](https://google.github.io/eng-practices/review/) — Engineering best practices for code review
+- [Introducing TanStack Oracles](https://tanstack.com/blog/introducing-tanstack-oracles) — Early preview of a framework where you state software behavior as "laws" and test real implementations against them to help coding agents find bugs 📌 Unread
 - [Claude Code Custom Agents & Skills](https://docs.anthropic.com/en/docs/claude-code/skills) — Build dedicated review agents or slash-command skills to automate code review workflows
 
 ---
