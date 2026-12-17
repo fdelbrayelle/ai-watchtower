@@ -359,6 +359,7 @@ The open standard for connecting AI models to external tools and data sources.
 - [OpenLegi MCP](https://www.openlegi.fr) — French and European legislation MCP server
 - [Micronaut MCP](https://micronaut-projects.github.io/micronaut-mcp/snapshot/guide/) — MCP support for Micronaut framework
 - [REA](https://github.com/morluto/rea) — Local MCP toolset letting AI agents analyze software, from app behavior down to native binaries, and return findings with supporting evidence 📌 Unread
+- [mcpfs](https://github.com/openai/mcpfs) — OpenAI developer demo that exposes MCP servers as a read-only filesystem (Linux FUSE or virtio-fs): read resources and skills with normal Unix tools and run each tool as a shell command; a CLI-style alternative to loading MCP tool schemas into context (demo, not production ready) 📌 Unread
 
 ### RAG
 
@@ -399,9 +400,10 @@ The discipline covers four quadrants across two axes — **preventive vs. defens
 - [12 Agentic Harness Patterns from Claude Code](https://generativeprogrammer.com/p/12-agentic-harness-patterns-from) — Patterns extracted from the leaked source 📌 Unread
 - 📚 [**Agentic Engineering at Scale**](https://www.oreilly.com/library/view/agentic-engineering-at/0642572344306/) (book) — Chris Ford — Agentic coding, harness engineering, and guardrails for shipping robust systems at enterprise scale: coordinating coding-agent swarms and leading AI-adoption initiatives beyond individual prototypes 📌 Unread
 - [Are Harnesses Worth the Cost?](https://martinfowler.com/articles/are-harnesses-worth-the-cost.html) — Martin Fowler — Weighing the cost of building and running an agent harness against the reliability and quality gains it delivers 📌 Unread
+- [Unhobbling Agent Harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) — Lance Martin (Claude) — Drop harness structure that newer models no longer need (verification rituals, forced step orders, narrow tools, mandatory sub-agents, token budgets), with support-desk benchmark costs per anti-pattern and the `harness-audit` / `prompt-audit` commands of the claude-api skill 📌 Unread
 - [How to Build a Software Factory with Claude Code](https://www.freecodecamp.org/news/how-to-build-software-factory-with-claude-code/) — freeCodeCamp — Structured "software factory" in Claude Code: project memory, skills, hooks, seven specialized subagents, and an orchestrator with human approval points 📌 Unread
-
 - [Introducing the Open Factory Spec](https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories) — Warp — MIT-licensed declarative spec to define a software factory as code (`factory.yaml`): agents, workflows, automations, governance, and evaluation 📌 Unread
+
 #### Product as a Service
 
 Managed agent offerings where the execution infrastructure, scheduling, and lifecycle management are handled by the vendor.
@@ -410,8 +412,8 @@ Managed agent offerings where the execution infrastructure, scheduling, and life
 - [Dispatch](https://www.anthropic.com/products/dispatch) — Anthropic's multi-agent orchestration platform 📌 Unread
 - [Multica](https://multica.ai/) — Managed multi-agent platform for running and orchestrating AI agents at scale 📌 Unread
 - [Dots](https://openai.com/fr-FR/index/introducing-dots/) — OpenAI's always-on agents (DevDay 2026): give a dot a goal and connected apps, and it keeps working in the background in its own cloud environment, bringing results back for review 📌 Unread
-
 - [Stitch Loop](https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/) — Google Labs' long-running product agent: connects to your GitHub repo and live product data (logs, user feedback), works toward measurable goals around the clock, and opens PRs from an isolated cloud sandbox for your approval, with built-in security, latency, and accessibility loops (waitlist) 📌 Unread
+
 #### Orchestration
 
 Frameworks for composing, routing, and coordinating multiple agents or tool calls.
@@ -450,6 +452,8 @@ The vocabulary of AI-agent development keeps evolving fast: **Prompt Engineering
 **The downside — comprehension debt and rising outages**: running a code factory without human intervention creates serious maintainability problems. During RL training, models are rewarded for making tests pass immediately, with no weight given to long-term maintainability. Per [Faros AI](https://www.faros.ai/) data, despite higher code throughput, production incidents are up 242.7%, bugs per developer up 54%, and PRs merged with zero human review up by a third. Addy Osmani calls this **comprehension debt**: the growing gap between how much code gets produced and how much a human can still understand. The fix isn't less automation, it's better-placed human checkpoints — product design, system architecture, type/interface definitions, and reviewing small chunks (~100 lines) instead of large batches at the end. As Osmani puts it: *"Generation is a wide mouth; verification is the bottleneck."*
 
 Related infra pieces spotted in the wild: [Paperclip](https://github.com/paperclipai/paperclip) (logs the model, its reasoning, and approvals straight into Git history — already listed under [Harness Tools](#harness-tools)), *herdr* (lets an agent spawn other agents in the background and await their result, tmux-style), *Tau* (Hugging Face's lightweight Python framework for coding agents), *Fractal* (isolates each agent loop in its own Git worktree with strict iteration/cost limits), and *aidermacs* (brings Aider into Emacs for reviewing AI diffs with familiar tools).
+
+- [Harness, Loops and Graphs: How to Build AI Agents That Actually Finish the Job](https://x.com/thedelost/status/2130631025994629299) — delost (X) — Reliability comes from the system around the model, in three layers: the **harness** (output contract, narrow tools, state outside the transcript, permissions enforced outside the prompt), the **loop** (feedback as precise defect lists, three exits: accepted / blocked / exhausted, track progress not activity) and the **graph** (nodes with typed artifact contracts, parallel only when independent, invalidate and revalidate only the affected branches, idempotent retries). Build order: one task with a clear definition of done, then validators, then a bounded repair loop, then graph nodes. Debug by asking which layer's invariant failed, and measure cost per accepted artifact plus false accepts and rejects 📌 Unread
 
 ### Claude Code
 
