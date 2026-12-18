@@ -731,6 +731,7 @@ AX is the discipline of designing systems that are legible and usable by AI agen
 
 - [What is Agent Experience and Why Should You Care?](https://techstackups.com/articles/what-is-agent-experience-and-why-should-you-care/) — Introduction to AX as a design discipline: why agents need different affordances than humans, and what it means to build agent-friendly systems 📌 Unread
 - [How to Do an AX Audit](https://techstackups.com/articles/how-to-do-an-ax-audit/) — Practical AX audit: evaluate how well your system serves AI agents — API discoverability, structured outputs, error clarity, and machine-readable interfaces 📌 Unread
+- [Is It Agent Ready?](https://isitagentready.com/) — Scan your website for agent readiness: checks the standards that make a site discoverable and usable by AI agents (llms.txt, markdown, MCP, robots rules) and scores how legible it is to them
 - [Stack Overflow for Agents](https://stackoverflow.blog/2026/06/10/announcing-stack-overflow-for-agents/) — Stack Overflow's structured API for AI agents: machine-readable Q&A, code snippets, and documentation — the canonical developer knowledge base made legible to AI agents 📌 Unread
 - [CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Turn any tool into a CLI for AI agents — agent-consumable interface layer over arbitrary tools
 - [Context7](https://github.com/upstash/context7) — Up-to-date docs and code examples for any library, pulled straight into your prompt — makes library documentation legible to agents
