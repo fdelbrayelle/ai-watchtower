@@ -375,6 +375,7 @@ The open standard for connecting AI models to external tools and data sources.
 ### Methodologies
 
 - [Agentic SDLC Handbook](https://danielmeppiel.github.io/agentic-sdlc-handbook/) — Practical handbook for applying AI agents across the full software development lifecycle 📌 Unread
+- [The Path to an AI-Native SDLC](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) — Anthropic — Getting-started guide for teams: set one speed and one quality target, map the delivery path, then fix one bottleneck at a time, moving each stage from "crawl" (people prompt) to "walk" (people approve) to "run" (people set policies) 📌 Unread
 - [SDLC & Team Topologies for AI Agents](https://blog.owulveryck.info/2026/07/02/sdlc-team-topologies.html) — Argues stream-aligned teams should focus on solution design while delegating implementation to AI agents, with enabling teams codifying guardrails and standards into self-service platform features — "an enabling team succeeds when it is no longer needed" 📌 Unread
 - [AI-Driven Development](https://www.ai-driven-development.org/) — Community and resources for AI-driven development practices and methodologies 📌 Unread
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — Breakthrough Method for Agile AI Development 📌 Unread
