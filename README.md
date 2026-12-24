@@ -252,6 +252,7 @@ AI accelerates output, but craft still matters. Build agents or skills specializ
 - **Other patterns** — Onion Architecture, CQRS, Event Sourcing — codify these as agent constraints or review skills so generated code stays structurally sound.
 - [QUALITY.md](https://getquality.md/) — Open file format for declaring a project's quality model: desired quality characteristics, their requirements, and the context behind them — lets teams and AI agents evaluate a codebase against shared quality standards and improve it through iterative loops 📌 Unread
 - [What if Clear was no longer our job?](https://medium.com/@tpierrain/what-if-clear-was-no-longer-our-job-16fe571ae206) — Thomas Pierrain 📌 Unread
+- [Rattle](https://github.com/anthropics/rattle) — Anthropic research preview (unmaintained): Rust-like, dependently-typed language with `requires`/`ensures` contracts for end-to-end formal verification, betting that proofs matter when LLMs write most code 📌 Unread
 
 ---
 
@@ -377,6 +378,7 @@ The open standard for connecting AI models to external tools and data sources.
 - [Agentic SDLC Handbook](https://danielmeppiel.github.io/agentic-sdlc-handbook/) — Practical handbook for applying AI agents across the full software development lifecycle 📌 Unread
 - [The Path to an AI-Native SDLC](https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start) — Anthropic — Getting-started guide for teams: set one speed and one quality target, map the delivery path, then fix one bottleneck at a time, moving each stage from "crawl" (people prompt) to "walk" (people approve) to "run" (people set policies) 📌 Unread
 - [SDLC & Team Topologies for AI Agents](https://blog.owulveryck.info/2026/07/02/sdlc-team-topologies.html) — Argues stream-aligned teams should focus on solution design while delegating implementation to AI agents, with enabling teams codifying guardrails and standards into self-service platform features — "an enabling team succeeds when it is no longer needed" 📌 Unread
+- [MCPs and Skills Won't Scale the Agentic SDLC](https://blog.owulveryck.info/fr/2026/12/19/mcps-and-skills-wont-scale-the-agentic-sdlc.html) — Olivier Wulveryck (FR) — A commodity harness is just the kernel: scaling the agentic SDLC needs trusted, governed distribution beyond MCP connectors and skills, then full agentic products 📌 Unread
 - [AI-Driven Development](https://www.ai-driven-development.org/) — Community and resources for AI-driven development practices and methodologies 📌 Unread
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) — Breakthrough Method for Agile AI Development 📌 Unread
 - [spec-kit](https://github.com/github/spec-kit) — GitHub's toolkit for writing AI-ready specs 📌 Unread
@@ -402,6 +404,7 @@ The discipline covers four quadrants across two axes — **preventive vs. defens
 - 📚 [**Agentic Engineering at Scale**](https://www.oreilly.com/library/view/agentic-engineering-at/0642572344306/) (book) — Chris Ford — Agentic coding, harness engineering, and guardrails for shipping robust systems at enterprise scale: coordinating coding-agent swarms and leading AI-adoption initiatives beyond individual prototypes 📌 Unread
 - [Are Harnesses Worth the Cost?](https://martinfowler.com/articles/are-harnesses-worth-the-cost.html) — Martin Fowler — Weighing the cost of building and running an agent harness against the reliability and quality gains it delivers 📌 Unread
 - [Unhobbling Agent Harnesses](https://claude.dev/blog/unhobbling-agent-harnesses/) — Lance Martin (Claude) — Drop harness structure that newer models no longer need (verification rituals, forced step orders, narrow tools, mandatory sub-agents, token budgets), with support-desk benchmark costs per anti-pattern and the `harness-audit` / `prompt-audit` commands of the claude-api skill 📌 Unread
+- [Rethinking Claude Code Best Practices](https://claude.dev/blog/rethinking-claude-code-best-practices/) — Lydia Hallie (Claude) — Best practices now live in your setup, not the prompt: trim CLAUDE.md, use auto mode, deny rules, sandboxing, cloud sessions and checks so unattended runs stay safe and verified 📌 Unread
 - [How to Build a Software Factory with Claude Code](https://www.freecodecamp.org/news/how-to-build-software-factory-with-claude-code/) — freeCodeCamp — Structured "software factory" in Claude Code: project memory, skills, hooks, seven specialized subagents, and an orchestrator with human approval points 📌 Unread
 - [Introducing the Open Factory Spec](https://www.warp.dev/blog/introducing-the-open-factory-spec-an-open-specification-for-software-factories) — Warp — MIT-licensed declarative spec to define a software factory as code (`factory.yaml`): agents, workflows, automations, governance, and evaluation 📌 Unread
 
